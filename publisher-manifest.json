@@ -1,0 +1,99 @@
+{
+  "version": 2,
+  "template_version": "7ffa5ebee0a6d05c86c7",
+  "page_size": 20,
+  "site_id": "bb154cb774b38e8ffd65ed19",
+  "owner": "vueukyavdu",
+  "repo": "page-4828c8c19b71ca5a6571e9e0",
+  "title": "小火箭分享",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "4828c8c19b71ca5a6571e9e0",
+      "a": "小火箭分享",
+      "b": "",
+      "entity": "小火箭分享",
+      "brand": "小火箭分享",
+      "separator": "",
+      "path": "index.html",
+      "hash": "0c0fad5cf4b2b46093a7b505cc4155c8068b5896e95243e8b3f4255c49246319",
+      "content": {
+        "keyword1": "小火箭分享",
+        "keyword2": "",
+        "primary_entity": "小火箭分享",
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": [],
+        "_offline": false,
+        "content": {
+          "AI_HERO_INTRO": "小火箭分享为您提供高质量的VPN加速服务，稳定节点支持流媒体解锁和游戏加速。立即访问官网下载客户端，开启高速网络之旅。",
+          "AI_DESCRIPTION": "小火箭分享为您提供高质量的VPN加速服务，稳定节点支持流媒体解锁和游戏加速。立即访问官网下载客户端，开启高速网络之旅。"
+        },
+        "_brand_page": {
+          "version": 1,
+          "body": "\n\n\n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    <style>\n        :root {\n            --primary: #0A2540;\n            --accent: #00BFFF;\n            --text: #1A1A1A;\n            --light: #F5F7FA;\n        }\n        * { margin:0; padding:0; box-sizing:border-box; }\n        body {\n            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;\n            line-height: 1.6;\n            color: var(--text);\n            background: var(--light);\n        }\n        .container {\n            max-width: 1200px;\n            margin: 0 auto;\n            padding: 0 20px;\n        }\n        header {\n            background: linear-gradient(135deg, var(--primary), #1E3A5F);\n            color: white;\n            padding: 1rem 0;\n            position: sticky;\n            top: 0;\n            z-index: 100;\n        }\n        nav {\n            display: flex;\n            justify-content: space-between;\n            align-items: center;\n            max-width: 1200px;\n            margin: 0 auto;\n        }\n        .logo {\n            font-size: 1.8rem;\n            font-weight: bold;\n        }\n        .nav-links {\n            display: flex;\n            gap: 2rem;\n        }\n        .nav-links a {\n            color: white;\n            text-decoration: none;\n            font-weight: 500;\n        }\n        .hero {\n            background: linear-gradient(135deg, var(--primary), #2E5A8F);\n            color: white;\n            padding: 4rem 0;\n            text-align: center;\n        }\n        .hero h1 {\n            font-size: 2.5rem;\n            margin-bottom: 1rem;\n        }\n        .hero p {\n            font-size: 1.2rem;\n            margin-bottom: 2rem;\n        }\n        .btn {\n            background: var(--accent);\n            color: var(--primary);\n            padding: 0.75rem 1.5rem;\n            border-radius: 4px;\n            text-decoration: none;\n            font-weight: bold;\n            display: inline-block;\n            margin: 0 0.5rem;\n        }\n        .plans {\n            padding: 4rem 0;\n            background: white;\n        }\n        .plans h2 {\n            text-align: center;\n            margin-bottom: 2rem;\n        }\n        .plans-grid {\n            display: grid;\n            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));\n            gap: 2rem;\n        }\n        .plan {\n            border: 2px solid var(--primary);\n            border-radius: 8px;\n            padding: 2rem;\n            transition: transform 0.3s;\n        }\n        .plan:hover {\n            transform: translateY(-5px);\n        }\n        .plan.featured {\n            border-color: var(--accent);\n            position: relative;\n        }\n        .plan.featured::after {\n            content: \"推荐\";\n            position: absolute;\n            top: -12px;\n            right: 20px;\n            background: var(--accent);\n            color: var(--primary);\n            padding: 0.25rem 1rem;\n            border-radius: 20px;\n            font-size: 0.9rem;\n        }\n        .plan h3 {\n            font-size: 1.5rem;\n            margin-bottom: 1rem;\n        }\n        .price {\n            font-size: 2rem;\n            font-weight: bold;\n            color: var(--primary);\n            margin: 1rem 0;\n        }\n        .annual {\n            color: #666;\n            font-size: 1rem;\n        }\n        .features {\n            list-style: none;\n        }\n        .features li {\n            padding: 0.5rem 0;\n            display: flex;\n            align-items: center;\n            gap: 0.5rem;\n        }\n        .features li::before {\n            content: \"✓\";\n            color: var(--accent);\n        }\n        .intro {\n            padding: 4rem 0;\n            background: var(--light);\n        }\n        .intro-grid {\n            display: grid;\n            grid-template-columns: 1fr;\n            gap: 4rem;\n            align-items: center;\n        }\n        .intro-text h2 {\n            margin-bottom: 1.5rem;\n        }\n        .intro-text p {\n            margin-bottom: 1rem;\n        }\n        .scenarios {\n            padding: 4rem 0;\n        }\n        .scenarios h2 {\n            text-align: center;\n            margin-bottom: 2rem;\n        }\n        .scenarios-grid {\n            display: grid;\n            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));\n            gap: 2rem;\n        }\n        .scenario {\n            background: white;\n            padding: 2rem;\n            border-radius: 8px;\n            box-shadow: 0 2px 10px rgba(0,0,0,0.1);\n        }\n        .scenario h3 {\n            color: var(--primary);\n            margin-bottom: 1rem;\n        }\n        .guide {\n            padding: 4rem 0;\n            background: white;\n        }\n        .guide h2 {\n            text-align: center;\n            margin-bottom: 2rem;\n        }\n        .guide-steps {\n            display: flex;\n            flex-direction: column;\n            gap: 1.5rem;\n        }\n        .step {\n            display: flex;\n            gap: 1.5rem;\n            align-items: flex-start;\n        }\n        .step-num {\n            background: var(--primary);\n            color: white;\n            width: 40px;\n            height: 40px;\n            border-radius: 50%;\n            display: flex;\n            align-items: center;\n            justify-content: center;\n            flex-shrink: 0;\n        }\n        .faq {\n            padding: 4rem 0;\n            background: var(--light);\n        }\n        .faq h2 {\n            text-align: center;\n            margin-bottom: 2rem;\n        }\n        details {\n            background: white;\n            margin-bottom: 1rem;\n            border-radius: 8px;\n            overflow: hidden;\n        }\n        summary {\n            padding: 1.5rem;\n            font-weight: bold;\n            cursor: pointer;\n            display: flex;\n            justify-content: space-between;\n            align-items: center;\n        }\n        details[open] summary {\n            background: #e0f7fa;\n        }\n        .answer {\n            padding: 1.5rem;\n            border-top: 1px solid #eee;\n        }\n        footer {\n            background: var(--primary);\n            color: white;\n            padding: 3rem 0 1rem;\n        }\n        .footer-content {\n            display: grid;\n            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));\n            gap: 2rem;\n        }\n        .footer-col h3 {\n            margin-bottom: 1rem;\n        }\n        .footer-col a {\n            color: #ccc;\n            text-decoration: none;\n            display: block;\n            margin: 0.5rem 0;\n        }\n        .footer-col p {\n            margin-bottom: 0.5rem;\n        }\n        .btn-footer {\n            background: var(--accent);\n            color: var(--primary);\n            padding: 0.75rem 1.5rem;\n            border-radius: 4px;\n            text-decoration: none;\n            display: inline-block;\n            margin-top: 1rem;\n        }\n        @media (max-width: 768px) {\n            .intro-grid {\n                grid-template-columns: 1fr;\n            }\n            .plans-grid {\n                grid-template-columns: 1fr;\n            }\n            .scenarios-grid {\n                grid-template-columns: 1fr;\n            }\n            .nav-links {\n                display: none;\n            }\n            .hero h1 {\n                font-size: 2rem;\n            }\n            .step {\n                flex-direction: column;\n            }\n        }\n        h1, h2, h3 {\n            font-weight: 700;\n        }\n    </style>\n\n\n<main>\n    <header>\n        <div class=\"container\">\n            <nav>\n                <div class=\"logo\">小火箭分享</div>\n                <div class=\"nav-links\">\n                    <a href=\"#plans\">套餐</a>\n                    <a href=\"#intro\">简介</a>\n                    <a href=\"#scenarios\">场景</a>\n                    <a href=\"#faq\">FAQ</a>\n                </div>\n            </nav>\n        </div>\n    </header>\n    <section class=\"hero\">\n        <div class=\"container\">\n            <h1>小火箭分享</h1>\n            <p>专业VPN网络加速器</p>\n            <p>稳定高速节点 • 多设备支持 • 流媒体解锁</p>\n            <a href=\"#plans\" class=\"btn\">立即查看套餐</a>\n            <a href=\"#faq\" class=\"btn\">查看常见问题</a>\n        </div>\n    </section>\n    <section class=\"plans\" id=\"plans\">\n        <div class=\"container\">\n            <h2>选择适合您的套餐</h2>\n            <div class=\"plans-grid\">\n                <div class=\"plan\">\n                    <h3>基础版</h3>\n                    <div class=\"price\">¥15/月</div>\n                    <div class=\"annual\">按年付仅需 ¥150/年</div>\n                    <ul class=\"features\">\n                        <li>每月 100GB 极速流量</li>\n                        <li>支持 3 台设备同时在线</li>\n                        <li>解锁基础流媒体</li>\n                        <li>普通线路节点池</li>\n                    </ul>\n                </div>\n                <div class=\"plan featured\">\n                    <h3>旗舰版</h3>\n                    <div class=\"price\">¥35/月</div>\n                    <div class=\"annual\">按年付仅需 ¥350/年</div>\n                    <ul class=\"features\">\n                        <li>每月 300GB 极速流量</li>\n                        <li>支持 5 台设备同时在线</li>\n                        <li>全节点原生流媒体解锁</li>\n                        <li>IPLC 专线游戏加速优化</li>\n                        <li>7x24 优先工单支持</li>\n                    </ul>\n                </div>\n                <div class=\"plan\">\n                    <h3>团队版</h3>\n                    <div class=\"price\">¥85/月</div>\n                    <div class=\"annual\">按年付仅需 ¥850/年</div>\n                    <ul class=\"features\">\n                        <li>每月 1000GB 极速流量</li>\n                        <li>支持 20 台设备同时在线</li>\n                        <li>VIP 专属高带宽节点</li>\n                        <li>支持企业定制路由</li>\n                        <li>专属客户经理服务</li>\n                    </ul>\n                </div>\n            </div>\n        </div>\n    </section>\n    <section class=\"intro\" id=\"intro\">\n        <div class=\"container\">\n            <div class=\"intro-grid\">\n                <div class=\"intro-text\">\n                    <h2>品牌简介</h2>\n                    <p>小火箭分享是一款专注于VPN网络加速的优质服务品牌。我们致力于为用户提供稳定可靠的节点网络和便捷的客户端下载体验，助力您畅享无忧上网。</p>\n                    <p>无论您是个人用户还是团队，都能在小火箭分享找到适合的套餐方案。</p>\n                </div>\n            </div>\n        </div>\n    </section>\n    <section class=\"scenarios\">\n        <div class=\"container\">\n            <h2>使用场景</h2>\n            <div class=\"scenarios-grid\">\n                <div class=\"scenario\">\n                    <h3>流媒体解锁</h3>\n                    <p>轻松解锁Netflix、YouTube、Disney+ 等全球热门流媒体平台。</p>\n                </div>\n                <div class=\"scenario\">\n                    <h3>游戏加速</h3>\n                    <p>IPLC 专线优化，降低延迟，提升游戏体验。</p>\n                </div>\n                <div class=\"scenario\">\n                    <h3>远程办公</h3>\n                    <p>安全稳定的网络连接，确保工作顺畅。</p>\n                </div>\n            </div>\n        </div>\n    </section>\n    <section class=\"guide\">\n        <div class=\"container\">\n            <h2>操作指南</h2>\n            <div class=\"guide-steps\">\n                <div class=\"step\">\n                    <div class=\"step-num\">1</div>\n                    <div>\n                        <h3>注册账号</h3>\n                        <p>访问官网，免费注册您的账号。</p>\n                    </div>\n                </div>\n                <div class=\"step\">\n                    <div class=\"step-num\">2</div>\n                    <div>\n                        <h3>下载客户端</h3>\n                        <p>选择您的操作系统下载小火箭分享客户端。</p>\n                    </div>\n                </div>\n                <div class=\"step\">\n                    <div class=\"step-num\">3</div>\n                    <div>\n                        <h3>选择节点</h3>\n                        <p>在客户端中选择合适的线路节点连接。</p>\n                    </div>\n                </div>\n                <div class=\"step\">\n                    <div class=\"step-num\">4</div>\n                    <div>\n                        <h3>开始使用</h3>\n                        <p>连接成功后，即可享受高速加速服务。</p>\n                    </div>\n                </div>\n            </div>\n        </div>\n    </section>\n    <section class=\"faq\" id=\"faq\">\n        <div class=\"container\">\n            <h2>常见问题</h2>\n            <details>\n                <summary>小火箭分享是什么？</summary>\n                <div class=\"answer\">\n                    小火箭分享是一个专业的VPN网络加速平台，提供高速稳定的节点和客户端下载服务，帮助用户畅享全球网络加速体验。\n                </div>\n            </details>\n            <details>\n                <summary>如何选择套餐？</summary>\n                <div class=\"answer\">\n                    根据您的使用需求选择：个人用户推荐基础版或旗舰版，团队用户可选择团队版。旗舰版适合需要流媒体解锁和游戏加速的用户。\n                </div>\n            </details>\n            <details>\n                <summary>支持哪些设备？</summary>\n                <div class=\"answer\">\n                    支持 Windows、Mac、Android、iOS 等主流设备，每套餐有不同的同时在线设备数。\n                </div>\n            </details>\n            <details>\n                <summary>如何下载客户端？</summary>\n                <div class=\"answer\">\n                    访问官网，找到对应操作系统的下载链接，免费下载并安装使用。\n                </div>\n            </details>\n            <details>\n                <summary>支持流媒体解锁吗？</summary>\n                <div class=\"answer\">\n                    是的，旗舰版及以上套餐支持全节点原生解锁 Netflix、YouTube 等流媒体平台。\n                </div>\n            </details>\n            <details>\n                <summary>节点质量如何？</summary>\n                <div class=\"answer\">\n                    我们提供高速稳定的节点池，IPLC 专线优化，7x24 保障网络稳定性。\n                </div>\n            </details>\n            <details>\n                <summary>客服支持如何？</summary>\n                <div class=\"answer\">\n                    旗舰版及以上提供 7x24 优先工单支持，团队版有专属客户经理。\n                </div>\n            </details>\n        </div>\n    </section>\n    <footer>\n        <div class=\"container\">\n            <div class=\"footer-content\">\n                <div class=\"footer-col\">\n                    <h3>小火箭分享</h3>\n                    <p>专业VPN加速服务</p>\n                    <a href=\"#plans\" class=\"btn-footer\">立即购买</a>\n                </div>\n                <div class=\"footer-col\">\n                    <h3>快速链接</h3>\n                    <a href=\"#intro\">品牌简介</a>\n                    <a href=\"#scenarios\">使用场景</a>\n                    <a href=\"#faq\">常见问题</a>\n                </div>\n                <div class=\"footer-col\">\n                    <h3>其他链接</h3>\n                    <a href=\"#\">官网</a>\n                    <a href=\"#\">下载中心</a>\n                    <a href=\"#\">客服中心</a>\n                </div>\n                <div class=\"footer-col\">\n                    <h3>联系我们</h3>\n                    <p>邮箱: support@xhf.com</p>\n                    <p>微信: 小火箭分享</p>\n                </div>\n            </div>\n            <p>© 2024 小火箭分享 所有权利保留</p>\n        </div>\n    </footer>\n<section><h2>套餐</h2>{{PLANS_HTML}}</section><section><h2>客户端</h2>{{CLIENTS_HTML}}</section></main>\n\n",
+          "hash": "1614882c4b8f511de24c65cc6fa4b74d50011cdbea0bf9aa68cb21d243e912e5",
+          "seo": {
+            "title": "小火箭分享 VPN 加速器 | 官网 | 客户端下载",
+            "keywords": "小火箭分享,VPN加速,客户端下载,网络加速器,机场订阅",
+            "description": "小火箭分享为您提供高质量的VPN加速服务，稳定节点支持流媒体解锁和游戏加速。立即访问官网下载客户端，开启高速网络之旅。"
+          },
+          "provider": "grok"
+        }
+      }
+    }
+  ],
+  "domain": {
+    "apex": "vlggm.cn",
+    "host": "p-0766976e8f.vlggm.cn",
+    "kind": "subdomain",
+    "candidate_roots_ref": "subdomain_roots:91e741dce7c147d9ce91af6f84daa678dae755807d903b04925261e0a3a8d804",
+    "prefix_mode": "auto"
+  },
+  "friendlinks": [],
+  "file_hashes": {
+    "index.html": "3e9e61cc23daa63936551f248b97b4290e4d01c9b63cfae3e4cbd647f7e4da04",
+    "sitemap.xml": "5d42534026f358b39db32706e766bc79d16c1826e6cdfc9dc49f5f16eebb8248",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "2e7a0a1524e2f3358168f3de1a4dfda5d9e397d3fcf5bdabb13052d6fc89a871",
+    "robots.txt": "d0855d6c092bee2b218ced3268c3f525ae8431ddabfb7705459c0dd46b636da3",
+    "dcf46a9ae33fb041b31a964ec7b50c5a.txt": "bd5f44488a36549f4ae6ed89634a6a86bc11ece11f90543eec76a2bac50b4bf8"
+  },
+  "revision": "e63376db9501c1a59ddc26801e5e845e5c1bf97707f98bd5db3f5fb6787d2190"
+}
